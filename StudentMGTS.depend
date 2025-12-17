@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1764441687 source:c:\users\thierry\desktop\studentmgts\main.c
+	<stdio.h>
+	<stdlib.h>
+	"student.h"
+
+1764441593 c:\users\thierry\desktop\studentmgts\student.h
+	<stdio.h>
+
+1764441768 source:c:\users\thierry\desktop\studentmgts\student.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"student.h"
+
+1764441687 source:c:\users\thierry\desktop\dsa\studentmgts\main.c
+	<stdio.h>
+	<stdlib.h>
+	"student.h"
+
+1765354642 c:\users\thierry\desktop\dsa\studentmgts\student.h
+	<stdio.h>
+
+1765355443 source:c:\users\thierry\desktop\dsa\studentmgts\student.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"student.h"
+
